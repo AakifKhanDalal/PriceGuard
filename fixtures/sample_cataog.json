@@ -1,0 +1,20 @@
+[
+  {
+    "sku": "SPK-BTH-500",
+    "name": "SoundCore 360 Bluetooth Speaker",
+    "brand": "SonicWave",
+    "category": "Audio",
+    "map_price": 8500.00,
+    "currency": "INR",
+    "description": "IP67 Waterproof Portable Stereo Speaker"
+  },
+  {
+    "sku": "KBD-MEC-87",
+    "name": "TactilePro TKL Mechanical Keyboard",
+    "brand": "AeroTech",
+    "category": "Peripherals",
+    "map_price": 6200.00,
+    "currency": "INR",
+    "description": "Hot-swappable RGB Mechanical Keyboard"
+  }
+]

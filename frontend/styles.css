@@ -1,0 +1,90 @@
+:root {
+  --pg-sidebar: #0f172a;
+  --pg-sidebar-hover: #1e293b;
+  --pg-accent: #2563eb;
+  --pg-bg: #f1f5f9;
+}
+
+body {
+  background-color: var(--pg-bg);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #1e293b;
+}
+
+.sidebar {
+  width: 260px;
+  min-height: 100vh;
+  background-color: var(--pg-sidebar);
+  color: #e2e8f0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+}
+
+.sidebar .nav-link {
+  color: #94a3b8;
+  border-radius: 8px;
+  margin: 2px 12px;
+  padding: 10px 14px;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+  background-color: var(--pg-sidebar-hover);
+  color: #ffffff;
+}
+
+.sidebar .nav-link.active {
+  border-left: 3px solid var(--pg-accent);
+}
+
+.main-content {
+  margin-left: 260px;
+  padding: 24px 32px;
+}
+
+.kpi-card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+  transition: transform 0.15s ease;
+}
+
+.kpi-card:hover {
+  transform: translateY(-2px);
+}
+
+.card-panel {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+}
+
+.view-section {
+  display: none;
+}
+
+.view-section.active {
+  display: block;
+}
+
+.badge-origin-fixture {
+  background-color: #e0f2fe;
+  color: #0369a1;
+}
+
+.badge-origin-seed {
+  background-color: #f3e8ff;
+  color: #6b21a8;
+}
+
+.badge-origin-live {
+  background-color: #dcfce7;
+  color: #15803d;
+}
